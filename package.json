@@ -2,7 +2,7 @@
   "name": "marccent-kits",
   "version": "0.1.0",
   "private": true,
-  "description": "Marccent's kits: field groups, post types, patterns and starter pages a site imports (marccent-theme's docs/KITS.md).",
+  "description": "Marccent's kits: field groups, post types, patterns and starter pages a site imports (marccent-company's engineering/KITS.md).",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
