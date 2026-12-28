@@ -1,5 +1,5 @@
 /*
- * The kits check (marccent-theme's docs/KITS.md): each built kit (dist/<name>.json) against the theme this repo pins
+ * The kits check (marccent-company's engineering/KITS.md): each built kit (dist/<name>.json) against the theme this repo pins
  * (node_modules/marccent-theme, or --theme <path>) and Marccent Blocks and Content (projects.json's paths). Fails when:
  * the kit header is missing a field, its output isn't one of markup/outputs.json's, or a kit it needs doesn't exist;
  * a block isn't one WordPress, Marccent Blocks or Marccent Content has; a class isn't one the theme defines; a component

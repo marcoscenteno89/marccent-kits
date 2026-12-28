@@ -1,5 +1,5 @@
 /*
- * Builds each kit (kits/<name>/kit.cjs) into the file people import (dist/<name>.json, docs/KITS.md's shape): its
+ * Builds each kit (kits/<name>/kit.cjs) into the file people import (dist/<name>.json, marccent-company's engineering/KITS.md shape): its
  * patterns' and pages' blocks saved by Marccent Blocks' serializer, so the editor opens them as valid blocks. Marccent
  * Blocks is found by projects.json's path (a checkout with its node_modules).
  *
